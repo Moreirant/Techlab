@@ -1,0 +1,30 @@
+TECHLAB — RESUMO SIMPLES
+
+Para que serve?
+O programa ajuda uma empresa a organizar os equipamentos de informática e os pedidos de suporte.
+
+O que é um ativo?
+É um equipamento cadastrado, como um servidor, computador ou aparelho de rede.
+
+O que é um chamado?
+É um pedido de ajuda técnica relacionado a um equipamento.
+
+Onde os dados ficam?
+No arquivo techlab.db, que usa o banco de dados SQLite.
+
+Como o projeto foi organizado?
+- negocio: representa os equipamentos e os chamados.
+- dao: salva, busca, altera e apaga informações no banco.
+- db: abre a conexão com o banco.
+- interfaces: definem operações que as classes devem seguir.
+- Main.java: mostra o menu e recebe as opções digitadas.
+
+Conceitos de POO usados:
+- Encapsulamento: os dados ficam dentro das classes e são acessados por métodos.
+- Herança: os tipos de equipamento aproveitam características da classe AtivoTI.
+- Abstração: AtivoTI representa o que os equipamentos têm em comum.
+- Polimorfismo: o sistema pode tratar diferentes equipamentos pelo tipo mais geral.
+- Interface: define operações que uma classe deve oferecer.
+
+Importante:
+Este resumo é um apoio para estudar. Confira o código e pratique as opções do menu antes de apresentar o projeto.
